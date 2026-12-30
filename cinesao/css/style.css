@@ -3,8 +3,6 @@
 /* ===== Mục 4.5: box-sizing cho mọi phần tử ===== */
 * {
   box-sizing: border-box;
-  margin:0 ;
-  padding:0 ;
 }
 
 /* ===== Mục 4.4: định dạng chung ===== */
@@ -49,18 +47,22 @@ h1 {
 
 /* ===== Mục 4.5: Box Model và Position ===== */
 .container {
-  width: 90%;
   max-width: 1200px;
-  
+  width: 90%;
+  margin: 0 auto;
 }
 
 .movie-card {
   flex-basis: 100%;
-  /* HOAN_THIEN */
+  border: 1px solid #334155;
+  border-radius: 12px;
+  background-color: #1e293b;
+  overflow:hidden;
 }
 
 .poster {
-  /* HOAN_THIEN */
+  margin: 0;
+  position: relative;
 }
 
 .age {
@@ -70,7 +72,10 @@ h1 {
   color: #111827;
   font-size: 0.75rem;
   font-weight: 700;
-  /* HOAN_THIEN */
+  position: absolute;
+  top: 0;
+  left: 0;
+  margin: 0.75rem;
 }
 
 .ribbon {
@@ -80,23 +85,37 @@ h1 {
   color: #ffffff;
   font-size: 0.75rem;
   font-weight: 700;
-  /* HOAN_THIEN */
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin: 0.75rem;
 }
 
 .site-header {
   background-color: #020617;
   border-bottom: 1px solid #1e293b;
-  /* HOAN_THIEN */
+  position: sticky;
+  top: 0;
+  z-index: 20;
 }
 
 .sidebar {
-  /* HOAN_THIEN */
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  margin: 5.5rem;
+  width: 300px;
+  flex: 0 0 300px;
+  align-items: flex-start;
 }
 
 /* ===== Mục 4.6: Flexbox ===== */
 .header-inner {
-  padding: 0.75rem 0;
-  /* HOAN_THIEN */
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
 }
 
 .logo {
@@ -111,43 +130,58 @@ h1 {
 }
 
 .main-nav ul {
-  /* HOAN_THIEN */
+  display: flex;
+  flex-direction: row;
+  gap: 1.5rem;
+  list-style: none;
+  padding :0;
 }
 
 .hero-inner {
-  /* HOAN_THIEN */
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
 }
 
 .hero-text {
-  /* HOAN_THIEN */
+  flex: 1;
 }
 
 .hero-img {
-  /* HOAN_THIEN */
+  width: 45%;
 }
 
 .layout {
-  /* HOAN_THIEN */
+  display: flex;
+  gap: 2rem;
 }
 
 .content {
-  /* HOAN_THIEN */
+  flex: 1;
 }
 
 .movie-list {
-  /* HOAN_THIEN */
+  flex-wrap: wrap;
+  gap: 1.5rem;
 }
 
 .movie-meta {
-  /* HOAN_THIEN */
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
 }
 
 .footer-inner {
-  /* HOAN_THIEN */
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  gap: 2rem;
 }
 
 .footer-col {
-  /* HOAN_THIEN */
+  flex: 1;
 }
 
 /* ===== Có sẵn: bảng, form, chân trang, trang trí (không chấm điểm, không cần sửa) ===== */
@@ -232,6 +266,8 @@ h3 {
 
 .poster img {
   display: block;
+  max-width: 100%;
+  height: auto;
 }
 
 .movie-body {
@@ -407,3 +443,47 @@ tfoot td {
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
 /* PHA_2 */
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+  }
+
+  .hero-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+  }
+
+  .hero-img {
+    width: 45%;
+    max-width: 45%;
+  }
+
+  .movie-card {
+    flex: 0 0 48%;
+  }
+}
+
+/* Từ 1024px: layout hai cột, sidebar bên phải, 3 thẻ phim mỗi hàng */
+@media (min-width: 1024px) {
+  .layout {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .sidebar {
+    position: sticky;
+    top: 5rem;
+    width: 300px;
+    max-width: 300px;
+    flex: 0 0 300px;
+  }
+
+  .movie-card {
+    flex: 0 0 30%;
+  }
+}

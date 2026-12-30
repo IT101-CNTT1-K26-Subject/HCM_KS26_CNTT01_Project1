@@ -41,7 +41,7 @@
     <div class="container layout">
       <div class="content">
         <section id="dang-chieu">
-          <h2001 class="section-title">Phim đang chiếu</h2001>
+          <h2 class="section-title">Phim đang chiếu</h2>
           <div class="movie-list">
           <article class="movie-card">
             <div class="poster">
@@ -193,11 +193,6 @@
 
       <aside class="sidebar"> <!-- doi thanh aside -->
         <section class="promo">
-          <form action="dang-ky.html" method="post" class="newsletter">
-            <label for="nl-email">Nhận lịch chiếu mỗi tuần</label>
-            <input type="email" name="nl_email" id="nl-email" required placeholder="abc@gmail.com">
-            <button type="submit">Đăng ký</button>
-          </form>
           <h2>Ưu đãi tuần này</h2>
           <ul>
             <li>Thứ Ba: vé đồng giá 50.000đ</li>
@@ -205,7 +200,11 @@
             <li>Combo bắp nước chỉ 69.000đ</li>
           </ul>
         </section>
-        <!-- HOAN_THIEN (Mục 4.3): form đăng ký nhận lịch chiếu -->
+        <form action="dang-ky.html" method="post" class="newsletter">
+            <label for="nl-email">Nhận lịch chiếu mỗi tuần</label>
+            <input type="email" name="nl_email" id="nl-email" required placeholder="abc@gmail.com">
+            <button type="submit">Đăng ký</button>
+          </form>
       </aside>
     </div>
   </main>

@@ -11,33 +11,33 @@
 
 ## 4.1. Khung trang và thẻ ngữ nghĩa
 
-- [ ] lang, viewport, title (index.html); viewport (dat-ve.html)
-- [ ] header, nav, main, aside, footer
-- [ ] Một h1; 2 section có h2; tên phim là h3
-- [ ] alt cho áp phích; link Facebook mở tab mới
+- [x] lang, viewport, title (index.html); viewport (dat-ve.html)
+- [x] header, nav, main, aside, footer
+- [x] Một h1; 2 section có h2; tên phim là h3
+- [x] alt cho áp phích; link Facebook mở tab mới
 
 ## 4.2. Bảng lịch chiếu
 
-- [ ] caption, thead 2 hàng, tbody, tfoot
-- [ ] rowspan, colspan, scope col và row
+- [x] caption, thead 2 hàng, tbody, tfoot
+- [x] rowspan, colspan, scope col và row
 
 ## 4.3. Biểu mẫu
 
-- [ ] Form đặt vé: method, action, 2 fieldset có legend, đủ các ô theo bảng
-- [ ] Form đăng ký trong aside
+- [x] Form đặt vé: method, action, 2 fieldset có legend, đủ các ô theo bảng
+- [x] Form đăng ký trong aside
 
 ## 4.4. CSS cơ bản
 
-- [ ] Liên kết style.css ở 2 trang
-- [ ] body, h1, liên kết chân trang
-- [ ] Sửa 3 lỗi ở khối SUA_LOI
+- [x] Liên kết style.css ở 2 trang
+- [x] body, h1, liên kết chân trang
+- [x] Sửa 3 lỗi ở khối SUA_LOI
 
 ## 4.5. Box Model và Position
 
-- [ ] box-sizing, .container, .movie-card
-- [ ] .poster, .age, .ribbon; header và sidebar dính
+- [x] box-sizing, .container, .movie-card
+- [x] .poster, .age, .ribbon; header và sidebar dính
 
 ## 4.6. Flexbox
 
-- [ ] Header, menu, hero
-- [ ] .layout, .movie-list, .movie-meta, chân trang
+- [x] Header, menu, hero
+- [x] .layout, .movie-list, .movie-meta, chân trang
